@@ -1,0 +1,36 @@
+<form>
+    <fieldset>
+        <section id="index" style="font-family: Arial, sans-serif;"></section>
+        <legend>Login form</legend>
+        <div>
+            <label for="login">Login:</label>
+            <input id="login" name="user-login" pattern="[a-zA-z]+" oninvalid="setCustomValidity('Only latin symbols')"
+                required>
+        </div>
+        <div>
+            <label for="password">Password:</label>
+            <input id="password" name="user-password" type="password" minlength="8" required>
+        </div>
+        <hr />
+
+        <button type="button" onclick="loginUser()">Login</button>
+        <script>
+            function loginUser() {
+                alert("✅ You are logged into your account.");
+            }
+        </script>
+
+        <button type="reset">Clear form</button>
+
+        <p>Don't have an account?</p>
+        <button type="button" onclick="window.location.href='register.html'">Register</button>
+</form>
+
+</section>
+</fieldset>
+
+<style>
+    body {
+        background-image: url('https://kartinki.pics/uploads/posts/2022-12/thumbs/1669954445_1-kartinkin-net-p-belii-fon-dlya-saita-krasivo-1.jpg');
+    }
+</style>

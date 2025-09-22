@@ -1,0 +1,85 @@
+<form>
+    <fieldset>
+        <section id="index" style="font-family: Arial, sans-serif;"></section>
+        <legend>Registration form</legend>
+        <div>
+            <label for="login">Login:</label>
+            <input id="login" name="user-login" oninvalid="setCustomValidity('Only latin symbols')" required>
+        </div>
+        <div>
+            <label for="password">Password:</label>
+            <input id="password" name="user-password" type="password" minlength="8" required>
+        </div>
+        <hr />
+
+        <div>
+            <label for="city">City:</label>
+            <select name="user-city" id="city" required>
+                <option value="gomel">Gomel</option>
+                <option value="minsk">Minsk</option>
+                <option value="vitebsk">Vitebsk</option>
+                <option value="brest">Brest</option>
+                <option value="grodno">Grodno</option>
+                <option value="mogilev">Mogilev</option>
+            </select>
+        </div>
+        <div>
+            <label for="country">Country:</label>
+            <select name="user-country" id="country">
+                <option value="belarus">Belarus</option>
+                <option value="other">I don't live in Belarus. Shipping to my country is not available.</option>
+            </select>
+        </div>
+        <hr />
+
+        <legend>Choose your gender:</legend>
+        <label for="male">Male</label>
+        <input type="radio" id="male" name="gender" value="male" required>
+
+        <label for="female">Female</label>
+        <input type="radio" id="female" name="gender" value="female" required>
+
+        <label for="other">Other</label>
+        <input type="radio" id="other" name="gender" value="other" required>
+        <hr />
+
+        <div>
+            <label for="email">E-mail</label>
+            <input id="email" name="user-mail" type="email" required>
+        </div>
+        <div>
+            <label for="phone">Phone</label>
+            <input id="phone" name="user-phone" type="tel" required>
+        </div>
+        <hr />
+
+        <div>
+            <legend>Select your year of birth:</legend>
+            <label for="fulldate"></label>
+            <input id="fulldate" name="user-age" type="date" required>
+        </div>
+        <hr />
+
+        <div>
+            <label for="agree">I agree to the processing of personal data</label>
+            <input id="agree" name="user-perconal-date" type="checkbox" value="agree" required>
+        </div>
+        <hr />
+
+        <button type="button" onclick="registerUser()">Register</button>
+        <script>
+            function registerUser() {
+                alert("✅ Registration was successful.Thank you for choosing our store!Now you can place an order, track your purchases, and access special offers for registered customers.");
+            }
+        </script>
+        <button type="reset">Clear form</button>
+</form>
+
+</section>
+</fieldset>
+
+<style>
+    body {
+        background-image: url('https://kartinki.pics/uploads/posts/2022-12/thumbs/1669954445_1-kartinkin-net-p-belii-fon-dlya-saita-krasivo-1.jpg');
+    }
+</style>
