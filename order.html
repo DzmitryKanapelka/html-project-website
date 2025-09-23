@@ -1,3 +1,53 @@
+<form>
+<fieldset>
+    <section id="index" style="font-family: Arial, sans-serif;"></section>
+    <legend>Order form</legend>
+
+    <div>
+        <legend>Buyer details:</legend>
+        <label for="phone">Phone:</label>
+        <input id="phone" name="user-phone" required>
+    </div>
+
+    <label for="comment">Comment:</label>
+    <textarea name="comment" id="user-comment"></textarea>
+    <hr>
+
+    <legend>Select a receiving method:</legend>
+
+    <label for="pickup">Pickup</label>
+    <input type="radio" id="pickup" name="receiving" value="pickup" required>
+
+    <label for="delivery">Delivery</label>
+    <input type="radio" id="delivery" name="receiving" value="delivery" required>
+    <hr>
+
+    <legend>Select payment method:</legend>
+    <label for="cash">Сash</label>
+    <input type="radio" id="cash" name="payment" value="cash" required>
+
+    <label for="card">Card</label>
+    <input type="radio" id="card" name="payment" value="card" required>
+    <hr>
+
+    <button type="submit" onclick="confirmOrder()">Confirm order</button>
+        <script>
+                function confirmOrder() {
+                    const form = document.querySelector("form");
+
+                    if (!form.checkValidity()) {
+                        alert("⚠️ Please fill in all required fields.");
+                        return;
+                    }
+
+                    alert("✅ Thank you for your order! Our operator will contact you within a few minutes.");
+                }
+        </script>
+
+        <button type="reset">Clear form</button>
+</fieldset>
+</form>
+
 <style>
     body {
         background-image: url('https://kartinki.pics/uploads/posts/2022-12/thumbs/1669954445_1-kartinkin-net-p-belii-fon-dlya-saita-krasivo-1.jpg');
