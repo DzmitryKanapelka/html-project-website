@@ -15,6 +15,7 @@
         <div>
             <label for="city">City:</label>
             <select name="user-city" id="city" required>
+                <option value="">Not selected</option>
                 <option value="gomel">Gomel</option>
                 <option value="minsk">Minsk</option>
                 <option value="vitebsk">Vitebsk</option>
@@ -66,20 +67,29 @@
         </div>
         <hr />
 
-        <button type="button" onclick="registerUser()">Register</button>
-        <script>
-            function registerUser() {
-                alert("✅ Registration was successful.Thank you for choosing our store!Now you can place an order, track your purchases, and access special offers for registered customers.");
-            }
-        </script>
-        <button type="reset">Clear form</button>
-</form>
+        <button type="submit" onclick="registerUser()">Register</button>
 
-</section>
-</fieldset>
+            <script>
+                function registerUser() {
+                    const form = document.querySelector("form");
 
-<style>
-    body {
-        background-image: url('https://kartinki.pics/uploads/posts/2022-12/thumbs/1669954445_1-kartinkin-net-p-belii-fon-dlya-saita-krasivo-1.jpg');
-    }
-</style>
+                    if (!form.checkValidity()) {
+                        alert("⚠️ Please fill in all required fields.");
+                        return;
+                    }
+
+                    alert("✅ Registration was successful! Thank you for choosing our store! Now you can place an order, track your purchases, and access special offers for registered customers.");
+                }
+            </script>
+
+            <button type="reset">Clear form</button>
+        </form>
+
+        </section>
+    </fieldset>
+
+    <style>
+        body {
+            background-image: url('https://kartinki.pics/uploads/posts/2022-12/thumbs/1669954445_1-kartinkin-net-p-belii-fon-dlya-saita-krasivo-1.jpg');
+        }
+    </style>

@@ -4,20 +4,27 @@
         <legend>Login form</legend>
         <div>
             <label for="login">Login:</label>
-            <input id="login" name="user-login" pattern="[a-zA-z]+" oninvalid="setCustomValidity('Only latin symbols')"
-                required>
+            <input id="login" name="user-login" pattern="[a-zA-z]+" oninvalid="setCustomValidity('Only latin symbols')" required>
         </div>
+
         <div>
             <label for="password">Password:</label>
             <input id="password" name="user-password" type="password" minlength="8" required>
         </div>
         <hr />
 
-        <button type="button" onclick="loginUser()">Login</button>
+        <button type="submit" onclick="loginUser()">Login</button>
         <script>
-            function loginUser() {
-                alert("✅ You are logged into your account.");
-            }
+                function loginUser() {
+                    const form = document.querySelector("form");
+
+                    if (!form.checkValidity()) {
+                        alert("⚠️ Please fill in all required fields.");
+                        return;
+                    }
+
+                    alert("✅ You are logged into your account.");
+                }
         </script>
 
         <button type="reset">Clear form</button>
