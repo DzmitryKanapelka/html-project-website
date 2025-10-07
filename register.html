@@ -1,18 +1,24 @@
-<form>
-    <fieldset>
-        <section id="index" style="font-family: Arial, sans-serif;"></section>
+<head>
+    <link rel="stylesheet" href="register.css">
+</head>
+
+<body>
+    <form class="form-box">
         <legend>Registration form</legend>
-        <div>
+
+        <div class="form-group">
             <label for="login">Login:</label>
-            <input id="login" name="user-login" oninvalid="setCustomValidity('Only latin symbols')" required>
+            <input id="login" name="user-login" pattern="[a-zA-Z]+" oninvalid="setCustomValidity('Only latin symbols')"
+                required>
         </div>
-        <div>
+
+        <div class="form-group">
             <label for="password">Password:</label>
             <input id="password" name="user-password" type="password" minlength="8" required>
         </div>
         <hr />
 
-        <div>
+        <div class="form-group">
             <label for="city">City:</label>
             <select name="user-city" id="city" required>
                 <option value="">Not selected</option>
@@ -24,72 +30,66 @@
                 <option value="mogilev">Mogilev</option>
             </select>
         </div>
-        <div>
+
+        <div class="form-group">
             <label for="country">Country:</label>
             <select name="user-country" id="country">
                 <option value="belarus">Belarus</option>
-                <option value="other">I don't live in Belarus. Shipping to my country is not available.</option>
+                <option value="other">Other (shipping not available)</option>
             </select>
         </div>
         <hr />
 
+
         <legend>Choose your gender:</legend>
-        <label for="male">Male</label>
-        <input type="radio" id="male" name="gender" value="male" required>
+        <label><input type="radio" name="gender" value="male" required> Male</label>
+        <label><input type="radio" name="gender" value="female" required> Female</label>
+        <label><input type="radio" name="gender" value="other" required> Other</label>
 
-        <label for="female">Female</label>
-        <input type="radio" id="female" name="gender" value="female" required>
-
-        <label for="other">Other</label>
-        <input type="radio" id="other" name="gender" value="other" required>
         <hr />
 
-        <div>
-            <label for="email">E-mail</label>
+        <div class="form-group">
+            <label for="email">E-mail:</label>
             <input id="email" name="user-mail" type="email" required>
         </div>
-        <div>
-            <label for="phone">Phone</label>
+
+        <div class="form-group">
+            <label for="phone">Phone:</label>
             <input id="phone" name="user-phone" type="tel" required>
         </div>
         <hr />
 
-        <div>
-            <legend>Select your year of birth:</legend>
-            <label for="fulldate"></label>
+        <div class="form-group">
+            <label for="fulldate">Year of birth:</label>
             <input id="fulldate" name="user-age" type="date" required>
         </div>
         <hr />
 
-        <div>
-            <label for="agree">I agree to the processing of personal data</label>
-            <input id="agree" name="user-perconal-date" type="checkbox" value="agree" required>
+        <div class="form-group">
+            <label>
+                <input id="agree" name="user-personal-data" type="checkbox" required>
+                I agree to the processing of personal data
+            </label>
         </div>
         <hr />
 
-        <button type="submit" onclick="registerUser()">Register</button>
-
-            <script>
-                function registerUser() {
-                    const form = document.querySelector("form");
-
-                    if (!form.checkValidity()) {
-                        alert("⚠️ Please fill in all required fields.");
-                        return;
-                    }
-
-                    alert("✅ Registration was successful! Thank you for choosing our store! Now you can place an order, track your purchases, and access special offers for registered customers.");
-                }
-            </script>
-
+        <div lass=form-actions>
+            <button type="submit" onclick="registerUser()">Register</button>
             <button type="reset">Clear form</button>
-        </form>
+        </div>
+    </form>
 
-        </section>
-    </fieldset>
+    <script>
+        function registerUser() {
+            const form = document.querySelector(".register-form");
 
-    <style>
-        body {
-            background-image: url('https://kartinki.pics/uploads/posts/2022-12/thumbs/1669954445_1-kartinkin-net-p-belii-fon-dlya-saita-krasivo-1.jpg');
+            if (!form.checkValidity()) {
+                alert("⚠️ Please fill in all required fields.");
+                return;
+            }
+
+            alert("✅ Registration was successful! Thank you for choosing our store!");
         }
-    </style>
+    </script>
+    </div>
+</body>

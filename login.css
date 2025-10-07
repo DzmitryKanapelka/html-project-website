@@ -1,0 +1,82 @@
+body {
+    background-image: url('https://kartinki.pics/uploads/posts/2022-12/thumbs/1669954445_1-kartinkin-net-p-belii-fon-dlya-saita-krasivo-1.jpg');
+    background-size: cover;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.form-box {
+    background: rgba(255, 255, 255, 1);
+    padding: 25px;
+    border-radius: 25px;
+    box-shadow: 0 30px 20px rgba(0, 0, 0, 0.3);
+    width: 300px;
+}
+
+legend {
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+
+.form-group {
+    margin-bottom: 15px;
+    /* display: flex; */
+    /* flex-direction: column; */
+}
+
+label {
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+input {
+    padding: 10px;
+    border: 2px solid #aaa;
+    border-radius: 25px;
+    outline: none;
+    transition: border 0.9s;
+}
+
+input:focus {
+    border-color: #00cc30;
+}
+
+button {
+    padding: 10px 14px;
+    border: none;
+    border-radius: 25px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.9s;
+
+}
+
+button:hover {
+    background: #b7f6ca;
+}
+
+button[type="submit"] {
+    background: #00cc30;
+
+}
+
+button.secondary {
+    background: #f0f0f0;
+    color: black;
+}
+
+
+button.link-btn {
+    background: transparent;
+    color: #00cc30;
+    text-decoration: underline;
+    margin-top: 10px;
+    display: block;
+    width: 100%;
+    text-align: center;
+}

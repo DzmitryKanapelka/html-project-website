@@ -1,0 +1,55 @@
+body {
+    background-image: url('https://kartinki.pics/uploads/posts/2022-12/thumbs/1669954445_1-kartinkin-net-p-belii-fon-dlya-saita-krasivo-1.jpg');
+    background-size: cover;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+#contacts {
+    background: rgba(255, 255, 255, 1);
+    max-width: 800px;
+    margin: 220px auto;
+    padding: 20px;
+    border-radius: 25px;
+    box-shadow: 0 30px 20px rgba(0,0,0,0.3);
+}
+
+#contacts h3 {
+    margin-top: 20px;
+    color: #333;
+}
+
+#contacts p {
+    margin: 10px 0;
+    font-size: 16px;
+}
+
+#contacts a {
+    color: #00cc30;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+#contacts a:hover {
+    text-decoration: underline;
+}
+
+.social-list {
+    list-style: none;
+    display: flex;
+    gap: 35px;
+    padding: 0;
+}
+
+.social-list li a {
+    background: #f0f0f0;
+    padding: 10px 14px;
+    border-radius: 25px;
+    transition: 0.9s;
+}
+
+.social-list li a:hover {
+    background: #b7f6ca;
+    color: white;
+}
